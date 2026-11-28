@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T13:10:00.464663+00:00",
+  "updatedAt": "2026-11-28T15:56:54.897083+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -270,7 +270,7 @@
       "title": "Brentford at Manchester United",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "Halftime",
       "completed": false,
       "broadcastVerified": false
     },
@@ -283,7 +283,7 @@
       "title": "Coventry City at Leeds United",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "Halftime",
       "completed": false,
       "broadcastVerified": false
     },
