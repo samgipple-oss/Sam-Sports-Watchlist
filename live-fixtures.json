@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T19:02:02.951178+00:00",
+  "updatedAt": "2026-11-28T21:55:05.148838+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -320,8 +320,8 @@
       "title": "Aston Villa at Ipswich Town",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Second Half",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -333,8 +333,8 @@
       "title": "Chicago Fire FC at Charlotte FC",
       "service": "Apple TV",
       "source": "Scheduled data feed",
-      "liveStatus": "Second Half",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -346,8 +346,8 @@
       "title": "San Jose Earthquakes at Houston Dynamo FC",
       "service": "Apple TV",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -359,7 +359,7 @@
       "title": "New England Revolution at Philadelphia Union",
       "service": "Apple TV",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "First Half",
       "completed": false,
       "broadcastVerified": true
     },
@@ -1265,7 +1265,7 @@
       "title": "Charlotte FC at Chicago Fire FC",
       "service": "Apple TV",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "Canceled",
       "completed": false,
       "broadcastVerified": true
     },
