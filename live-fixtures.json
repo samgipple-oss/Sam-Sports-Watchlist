@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:00:08.749414+00:00",
+  "updatedAt": "2026-11-29T13:11:27.623914+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -389,7 +389,7 @@
       "title": "Liverpool at Everton",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "Second Half",
       "completed": false,
       "broadcastVerified": false
     },
