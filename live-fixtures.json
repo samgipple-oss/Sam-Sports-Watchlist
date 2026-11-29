@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:11:27.623914+00:00",
+  "updatedAt": "2026-11-29T15:55:55.482437+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -389,8 +389,8 @@
       "title": "Liverpool at Everton",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Second Half",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -426,7 +426,7 @@
       "title": "AFC Bournemouth at Fulham",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "Second Half",
       "completed": false,
       "broadcastVerified": false
     },
@@ -439,7 +439,7 @@
       "title": "Hull City at Crystal Palace",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "Second Half",
       "completed": false,
       "broadcastVerified": false
     },
@@ -452,7 +452,7 @@
       "title": "Newcastle United at Brighton & Hove Albion",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "Second Half",
       "completed": false,
       "broadcastVerified": false
     },
@@ -465,7 +465,7 @@
       "title": "Tottenham Hotspur at Sunderland",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "Second Half",
       "completed": false,
       "broadcastVerified": false
     },
