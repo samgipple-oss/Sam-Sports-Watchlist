@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:22:43.380926+00:00",
+  "updatedAt": "2026-11-29T04:05:56.011023+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -298,8 +298,8 @@
       "title": "Brooklyn Nets at Charlotte Hornets",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "In Progress",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -311,8 +311,8 @@
       "title": "Nashville SC at FC Cincinnati",
       "service": "Apple TV",
       "source": "Scheduled data feed",
-      "liveStatus": "Second Half",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -324,8 +324,8 @@
       "title": "Indiana Pacers at Chicago Bulls",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "In Progress",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -337,8 +337,8 @@
       "title": "Oklahoma City Thunder at Milwaukee Bucks",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "In Progress",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -350,8 +350,8 @@
       "title": "Philadelphia 76ers at Houston Rockets",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -363,20 +363,20 @@
       "title": "St. Louis CITY SC at LAFC",
       "service": "Apple TV",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": true
     },
     {
       "id": "espn:soccer/usa.1:401933721",
       "date": "2026-11-29",
-      "time": "03:30",
+      "time": "04:00",
       "sport": "MLS",
       "competition": "MLS",
       "title": "FC Dallas at Portland Timbers",
       "service": "Apple TV",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "In Progress",
       "completed": false,
       "broadcastVerified": true
     },
@@ -1191,7 +1191,7 @@
       "title": "FC Cincinnati at Nashville SC",
       "service": "Apple TV",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "Canceled",
       "completed": false,
       "broadcastVerified": true
     },
