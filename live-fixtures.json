@@ -1,47 +1,8 @@
 {
-  "updatedAt": "2026-11-28T21:55:05.148838+00:00",
+  "updatedAt": "2026-11-29T01:22:43.380926+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
-    {
-      "id": "espn:football/nfl:401873081",
-      "date": "2026-11-26",
-      "time": "18:00",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "Chicago Bears at Detroit Lions",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:football/nfl:401873080",
-      "date": "2026-11-26",
-      "time": "21:30",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "Philadelphia Eagles at Dallas Cowboys",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:football/nfl:401873082",
-      "date": "2026-11-27",
-      "time": "01:20",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "Kansas City Chiefs at Buffalo Bills",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": false
-    },
     {
       "id": "espn:soccer/eng.1:401879225",
       "date": "2026-11-27",
@@ -238,30 +199,6 @@
       "broadcastVerified": true
     },
     {
-      "id": "nationschampionship:2026:11-28:13:10",
-      "date": "2026-11-28",
-      "time": "13:10",
-      "sport": "Rugby",
-      "competition": "Nations Championship Finals",
-      "title": "Northern 5 vs Southern 5",
-      "service": "ITVX",
-      "broadcastVerified": true,
-      "broadcastSource": "https://www.radiotimes.com/tv/sport/rugby-union/nations-championship-2026-tv/",
-      "source": "Published 2026 Nations Championship schedule"
-    },
-    {
-      "id": "ukrugby:2026-11-28:wales:japan",
-      "date": "2026-11-28",
-      "time": "13:10",
-      "sport": "Rugby",
-      "competition": "Rugby Union",
-      "title": "Wales vs Japan",
-      "service": "ITVX",
-      "source": "UK rugby TV guide",
-      "broadcastVerified": true,
-      "broadcastSource": "https://www.wheresthematch.com/rugby-union-internationals-on-tv/"
-    },
-    {
       "id": "espn:soccer/eng.1:401879226",
       "date": "2026-11-28",
       "time": "15:00",
@@ -286,30 +223,6 @@
       "liveStatus": "Full Time",
       "completed": true,
       "broadcastVerified": false
-    },
-    {
-      "id": "ukrugby:2026-11-28:england:new-zealand",
-      "date": "2026-11-28",
-      "time": "16:40",
-      "sport": "Rugby",
-      "competition": "Rugby Union",
-      "title": "England vs New Zealand",
-      "service": "ITVX",
-      "source": "UK rugby TV guide",
-      "broadcastVerified": true,
-      "broadcastSource": "https://www.wheresthematch.com/rugby-union-internationals-on-tv/"
-    },
-    {
-      "id": "nationschampionship:2026:11-28:16:40",
-      "date": "2026-11-28",
-      "time": "16:40",
-      "sport": "Rugby",
-      "competition": "Nations Championship Finals",
-      "title": "Northern 2 vs Southern 2",
-      "service": "ITVX",
-      "broadcastVerified": true,
-      "broadcastSource": "https://www.radiotimes.com/tv/sport/rugby-union/nations-championship-2026-tv/",
-      "source": "Published 2026 Nations Championship schedule"
     },
     {
       "id": "espn:soccer/eng.1:401878752",
@@ -359,8 +272,8 @@
       "title": "New England Revolution at Philadelphia Union",
       "service": "Apple TV",
       "source": "Scheduled data feed",
-      "liveStatus": "First Half",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -372,8 +285,8 @@
       "title": "Orlando Magic at Washington Wizards",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -385,7 +298,7 @@
       "title": "Brooklyn Nets at Charlotte Hornets",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "In Progress",
       "completed": false,
       "broadcastVerified": true
     },
@@ -398,7 +311,7 @@
       "title": "Nashville SC at FC Cincinnati",
       "service": "Apple TV",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "Second Half",
       "completed": false,
       "broadcastVerified": true
     },
@@ -411,7 +324,7 @@
       "title": "Indiana Pacers at Chicago Bulls",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "In Progress",
       "completed": false,
       "broadcastVerified": true
     },
@@ -424,7 +337,7 @@
       "title": "Oklahoma City Thunder at Milwaukee Bucks",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "In Progress",
       "completed": false,
       "broadcastVerified": true
     },
@@ -5819,16 +5732,193 @@
       "liveStatus": "Scheduled",
       "completed": false,
       "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401910237",
+      "date": "2027-01-02",
+      "time": "00:30",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "LA Clippers at Toronto Raptors",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401910236",
+      "date": "2027-01-02",
+      "time": "00:30",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "Orlando Magic at Detroit Pistons",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401910238",
+      "date": "2027-01-02",
+      "time": "01:00",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "Philadelphia 76ers at Milwaukee Bucks",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401910239",
+      "date": "2027-01-02",
+      "time": "01:30",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "Dallas Mavericks at Houston Rockets",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401910240",
+      "date": "2027-01-02",
+      "time": "02:30",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "Boston Celtics at Utah Jazz",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:soccer/eng.1:401878728",
+      "date": "2027-01-02",
+      "time": "12:30",
+      "sport": "Football",
+      "competition": "Premier League",
+      "title": "Manchester United at Brighton & Hove Albion",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
+      "id": "espn:soccer/eng.1:401879181",
+      "date": "2027-01-02",
+      "time": "15:00",
+      "sport": "Football",
+      "competition": "Premier League",
+      "title": "Coventry City at Liverpool",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
+      "id": "espn:soccer/eng.1:401879184",
+      "date": "2027-01-02",
+      "time": "15:00",
+      "sport": "Football",
+      "competition": "Premier League",
+      "title": "Crystal Palace at Brentford",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
+      "id": "espn:soccer/eng.1:401879179",
+      "date": "2027-01-02",
+      "time": "15:00",
+      "sport": "Football",
+      "competition": "Premier League",
+      "title": "Fulham at Nottingham Forest",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
+      "id": "espn:soccer/eng.1:401879178",
+      "date": "2027-01-02",
+      "time": "15:00",
+      "sport": "Football",
+      "competition": "Premier League",
+      "title": "Hull City at Sunderland",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
+      "id": "espn:soccer/eng.1:401879185",
+      "date": "2027-01-02",
+      "time": "15:00",
+      "sport": "Football",
+      "competition": "Premier League",
+      "title": "Ipswich Town at Arsenal",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
+      "id": "espn:soccer/eng.1:401878729",
+      "date": "2027-01-02",
+      "time": "17:30",
+      "sport": "Football",
+      "competition": "Premier League",
+      "title": "Aston Villa at AFC Bournemouth",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
+      "id": "espn:basketball/nba:401910241",
+      "date": "2027-01-02",
+      "time": "18:00",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "Cleveland Cavaliers at Charlotte Hornets",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401910242",
+      "date": "2027-01-02",
+      "time": "22:00",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "New York Knicks at Denver Nuggets",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
     }
   ],
   "coverage": [
     {
       "feed": "baseball/mlb",
-      "date": "2026-11-26",
-      "ok": true
-    },
-    {
-      "feed": "baseball/mlb",
       "date": "2026-11-27",
       "ok": true
     },
@@ -6008,8 +6098,8 @@
       "ok": true
     },
     {
-      "feed": "basketball/nba",
-      "date": "2026-11-26",
+      "feed": "baseball/mlb",
+      "date": "2027-01-02",
       "ok": true
     },
     {
@@ -6193,8 +6283,8 @@
       "ok": true
     },
     {
-      "feed": "football/nfl",
-      "date": "2026-11-26",
+      "feed": "basketball/nba",
+      "date": "2027-01-02",
       "ok": true
     },
     {
@@ -6378,8 +6468,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/eng.1",
-      "date": "2026-11-26",
+      "feed": "football/nfl",
+      "date": "2027-01-02",
       "ok": true
     },
     {
@@ -6563,8 +6653,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/eng.w.1",
-      "date": "2026-11-26",
+      "feed": "soccer/eng.1",
+      "date": "2027-01-02",
       "ok": true
     },
     {
@@ -6748,8 +6838,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/uefa.champions",
-      "date": "2026-11-26",
+      "feed": "soccer/eng.w.1",
+      "date": "2027-01-02",
       "ok": true
     },
     {
@@ -6933,8 +7023,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/uefa.nations",
-      "date": "2026-11-26",
+      "feed": "soccer/uefa.champions",
+      "date": "2027-01-02",
       "ok": true
     },
     {
@@ -7118,8 +7208,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/uefa.wchampions",
-      "date": "2026-11-26",
+      "feed": "soccer/uefa.nations",
+      "date": "2027-01-02",
       "ok": true
     },
     {
@@ -7303,8 +7393,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/usa.1",
-      "date": "2026-11-26",
+      "feed": "soccer/uefa.wchampions",
+      "date": "2027-01-02",
       "ok": true
     },
     {
@@ -7485,6 +7575,11 @@
     {
       "feed": "soccer/usa.1",
       "date": "2027-01-01",
+      "ok": true
+    },
+    {
+      "feed": "soccer/usa.1",
+      "date": "2027-01-02",
       "ok": true
     }
   ],
