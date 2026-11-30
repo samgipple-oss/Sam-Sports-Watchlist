@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:15:47.128134+00:00",
+  "updatedAt": "2026-11-30T19:16:46.663371+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -966,19 +966,6 @@
       "broadcastVerified": true
     },
     {
-      "id": "espn:soccer/usa.1:401933735",
-      "date": "2026-12-03",
-      "time": "01:00",
-      "sport": "MLS",
-      "competition": "MLS",
-      "title": "LAFC at St. Louis CITY SC",
-      "service": "Apple TV",
-      "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
-      "broadcastVerified": true
-    },
-    {
       "id": "espn:basketball/nba:401910081",
       "date": "2026-12-03",
       "time": "01:00",
@@ -1038,6 +1025,19 @@
       "competition": "NBA",
       "title": "Toronto Raptors at San Antonio Spurs",
       "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:soccer/usa.1:401933735",
+      "date": "2026-12-03",
+      "time": "01:30",
+      "sport": "MLS",
+      "competition": "MLS",
+      "title": "LAFC at St. Louis CITY SC",
+      "service": "Apple TV",
       "source": "Scheduled data feed",
       "liveStatus": "Scheduled",
       "completed": false,
