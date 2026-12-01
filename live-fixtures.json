@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T20:11:54.368088+00:00",
+  "updatedAt": "2026-12-01T22:51:42.029851+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -454,8 +454,8 @@
       "title": "Ipswich Town at Coventry City",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "First Half",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
