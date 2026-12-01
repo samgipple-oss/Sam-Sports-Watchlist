@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T17:01:16.242133+00:00",
+  "updatedAt": "2026-12-01T20:11:54.368088+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -454,7 +454,7 @@
       "title": "Ipswich Town at Coventry City",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "First Half",
       "completed": false,
       "broadcastVerified": false
     },
@@ -2319,6 +2319,19 @@
       "broadcastVerified": false
     },
     {
+      "id": "espn:football/nfl:401873119",
+      "date": "2026-12-13",
+      "time": "18:00",
+      "sport": "NFL",
+      "competition": "NFL",
+      "title": "Kansas City Chiefs at Cincinnati Bengals",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
       "id": "espn:football/nfl:401873115",
       "date": "2026-12-13",
       "time": "18:00",
@@ -2403,19 +2416,6 @@
       "sport": "NFL",
       "competition": "NFL",
       "title": "Los Angeles Chargers at Las Vegas Raiders",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:football/nfl:401873119",
-      "date": "2026-12-13",
-      "time": "21:25",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "Kansas City Chiefs at Cincinnati Bengals",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
       "liveStatus": "Scheduled",
