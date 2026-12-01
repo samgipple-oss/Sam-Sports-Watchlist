@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:13:45.189835+00:00",
+  "updatedAt": "2026-12-01T08:35:24.312791+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -441,8 +441,8 @@
       "title": "New Orleans Pelicans at Sacramento Kings",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "In Progress",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -1109,6 +1109,19 @@
       "broadcastVerified": true
     },
     {
+      "id": "espn:soccer/usa.1:401937601",
+      "date": "2026-12-06",
+      "time": "00:30",
+      "sport": "MLS",
+      "competition": "MLS",
+      "title": "Columbus Crew at TBD Home",
+      "service": "Apple TV",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
       "id": "espn:basketball/nba:401909453",
       "date": "2026-12-06",
       "time": "03:00",
@@ -1159,6 +1172,19 @@
       "liveStatus": "Scheduled",
       "completed": false,
       "broadcastVerified": false
+    },
+    {
+      "id": "espn:soccer/usa.1:401937455",
+      "date": "2026-12-06",
+      "time": "17:00",
+      "sport": "MLS",
+      "competition": "MLS",
+      "title": "FC Cincinnati at Charlotte FC",
+      "service": "Apple TV",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
     },
     {
       "id": "espn:football/nfl:401873097",
@@ -1265,6 +1291,19 @@
       "broadcastVerified": true
     },
     {
+      "id": "espn:soccer/usa.1:401937600",
+      "date": "2026-12-06",
+      "time": "20:30",
+      "sport": "MLS",
+      "competition": "MLS",
+      "title": "TBD Away at FC Dallas",
+      "service": "Apple TV",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
       "id": "espn:football/nfl:401873103",
       "date": "2026-12-06",
       "time": "21:05",
@@ -1350,6 +1389,19 @@
       "competition": "NBA",
       "title": "Washington Wizards at New York Knicks",
       "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:soccer/usa.1:401937447",
+      "date": "2026-12-06",
+      "time": "23:30",
+      "sport": "MLS",
+      "competition": "MLS",
+      "title": "TBD Away at Vancouver Whitecaps",
+      "service": "Apple TV",
       "source": "Scheduled data feed",
       "liveStatus": "Scheduled",
       "completed": false,
