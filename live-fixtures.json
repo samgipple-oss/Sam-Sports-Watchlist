@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T05:16:38.531325+00:00",
+  "updatedAt": "2026-12-02T08:36:35.357864+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -207,8 +207,8 @@
       "title": "Utah Jazz at Golden State Warriors",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "In Progress",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -220,8 +220,8 @@
       "title": "Minnesota Timberwolves at Portland Trail Blazers",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Halftime",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
