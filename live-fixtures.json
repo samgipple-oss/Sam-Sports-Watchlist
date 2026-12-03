@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:21:40.291100+00:00",
+  "updatedAt": "2026-12-03T08:42:41.130686+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -402,8 +402,8 @@
       "title": "Minnesota Timberwolves at LA Clippers",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "End of Period",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -607,7 +607,7 @@
       "time": "00:30",
       "sport": "MLS",
       "competition": "MLS",
-      "title": "Columbus Crew at TBD Home",
+      "title": "Columbus Crew at New England Revolution",
       "service": "Apple TV",
       "source": "Scheduled data feed",
       "liveStatus": "Scheduled",
@@ -789,7 +789,7 @@
       "time": "20:30",
       "sport": "MLS",
       "competition": "MLS",
-      "title": "TBD Away at FC Dallas",
+      "title": "St. Louis CITY SC at FC Dallas",
       "service": "Apple TV",
       "source": "Scheduled data feed",
       "liveStatus": "Scheduled",
@@ -893,7 +893,7 @@
       "time": "23:30",
       "sport": "MLS",
       "competition": "MLS",
-      "title": "TBD Away at Vancouver Whitecaps",
+      "title": "San Jose Earthquakes at Vancouver Whitecaps",
       "service": "Apple TV",
       "source": "Scheduled data feed",
       "liveStatus": "Scheduled",
