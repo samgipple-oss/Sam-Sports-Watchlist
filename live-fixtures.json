@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T17:11:17.638646+00:00",
+  "updatedAt": "2026-12-03T20:06:20.323138+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -415,7 +415,7 @@
       "title": "Fulham at Tottenham Hotspur",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "First Half",
       "completed": false,
       "broadcastVerified": false
     },
