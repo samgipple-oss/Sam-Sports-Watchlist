@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:28:11.196107+00:00",
+  "updatedAt": "2026-12-04T07:36:55.847928+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -350,8 +350,8 @@
       "title": "Utah Jazz at Portland Trail Blazers",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "In Progress",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -1318,19 +1318,6 @@
       "broadcastVerified": true
     },
     {
-      "id": "espn:basketball/nba:401909456",
-      "date": "2026-12-11",
-      "time": "05:00",
-      "sport": "NBA",
-      "competition": "NBA",
-      "title": "TBD at TBD",
-      "service": "League Pass",
-      "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
-      "broadcastVerified": true
-    },
-    {
       "id": "espn:soccer/eng.w.1:401902851",
       "date": "2026-12-11",
       "time": "19:00",
@@ -1355,6 +1342,19 @@
       "liveStatus": "Scheduled",
       "completed": false,
       "broadcastVerified": false
+    },
+    {
+      "id": "espn:basketball/nba:401909456",
+      "date": "2026-12-12",
+      "time": "01:00",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "TBD at TBD",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
     },
     {
       "id": "espn:soccer/eng.w.1:401902848",
