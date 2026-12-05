@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:43:25.966851+00:00",
+  "updatedAt": "2026-12-05T17:57:30.580035+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -103,21 +103,8 @@
       "title": "Liverpool at Chelsea",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:soccer/eng.1:401879210",
-      "date": "2026-12-05",
-      "time": "15:00",
-      "sport": "Football",
-      "competition": "Premier League",
-      "title": "Coventry City at Manchester United",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -129,8 +116,8 @@
       "title": "Crystal Palace at Aston Villa",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -142,8 +129,8 @@
       "title": "Hull City at AFC Bournemouth",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -155,7 +142,20 @@
       "title": "Ipswich Town at Leeds United",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "Full Time",
+      "completed": true,
+      "broadcastVerified": false
+    },
+    {
+      "id": "espn:soccer/eng.1:401879210",
+      "date": "2026-12-05",
+      "time": "16:35",
+      "sport": "Football",
+      "competition": "Premier League",
+      "title": "Coventry City at Manchester United",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Second Half",
       "completed": false,
       "broadcastVerified": false
     },
@@ -168,7 +168,7 @@
       "title": "Brighton & Hove Albion at Nottingham Forest",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "First Half",
       "completed": false,
       "broadcastVerified": false
     },
