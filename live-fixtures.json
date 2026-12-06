@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:01:50.161069+00:00",
+  "updatedAt": "2026-12-06T07:29:22.832012+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -129,8 +129,8 @@
       "title": "Boston Celtics at Detroit Pistons",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -142,8 +142,8 @@
       "title": "Columbus Crew at New England Revolution",
       "service": "Apple TV",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -155,8 +155,8 @@
       "title": "Memphis Grizzlies at Portland Trail Blazers",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -550,32 +550,6 @@
       "broadcastVerified": false
     },
     {
-      "id": "espn:basketball/nba:401937080",
-      "date": "2026-12-08",
-      "time": "05:00",
-      "sport": "NBA",
-      "competition": "NBA",
-      "title": "San Antonio Spurs at TBD",
-      "service": "League Pass",
-      "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
-      "broadcastVerified": true
-    },
-    {
-      "id": "espn:basketball/nba:401937079",
-      "date": "2026-12-08",
-      "time": "05:00",
-      "sport": "NBA",
-      "competition": "NBA",
-      "title": "TBD at TBD",
-      "service": "League Pass",
-      "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
-      "broadcastVerified": true
-    },
-    {
       "id": "espn:soccer/uefa.champions:401915290",
       "date": "2026-12-08",
       "time": "17:45",
@@ -692,6 +666,32 @@
       "liveStatus": "Scheduled",
       "completed": false,
       "broadcastVerified": false
+    },
+    {
+      "id": "espn:basketball/nba:401937079",
+      "date": "2026-12-09",
+      "time": "00:00",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "Boston Celtics at Atlanta Hawks",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401937080",
+      "date": "2026-12-09",
+      "time": "02:30",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "San Antonio Spurs at Memphis Grizzlies",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
     },
     {
       "id": "espn:soccer/uefa.champions:401915283",
@@ -824,6 +824,19 @@
       "broadcastVerified": true
     },
     {
+      "id": "espn:basketball/nba:401938680",
+      "date": "2026-12-11",
+      "time": "00:00",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "Detroit Pistons at Philadelphia 76ers",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
       "id": "espn:basketball/nba:401937109",
       "date": "2026-12-11",
       "time": "00:00",
@@ -869,6 +882,19 @@
       "sport": "NBA",
       "competition": "NBA",
       "title": "New Orleans Pelicans at Brooklyn Nets",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401938765",
+      "date": "2026-12-11",
+      "time": "01:00",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "Portland Trail Blazers at Dallas Mavericks",
       "service": "League Pass",
       "source": "Scheduled data feed",
       "liveStatus": "Scheduled",
