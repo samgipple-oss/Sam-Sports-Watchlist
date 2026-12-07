@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:12:38.764318+00:00",
+  "updatedAt": "2026-12-07T08:07:57.478152+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -337,8 +337,8 @@
       "title": "Buffalo Bills at New England Patriots",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "In Progress",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -350,8 +350,8 @@
       "title": "Carolina Panthers at Minnesota Vikings",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "In Progress",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -363,8 +363,8 @@
       "title": "Milwaukee Bucks at Utah Jazz",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "In Progress",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -376,8 +376,8 @@
       "title": "Orlando Magic at Cleveland Cavaliers",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Halftime",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -389,8 +389,8 @@
       "title": "Washington Wizards at New York Knicks",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "In Progress",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -402,8 +402,8 @@
       "title": "San Jose Earthquakes at Vancouver Whitecaps",
       "service": "Apple TV",
       "source": "Scheduled data feed",
-      "liveStatus": "First Half",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -415,8 +415,8 @@
       "title": "LA Clippers at Minnesota Timberwolves",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "In Progress",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -428,8 +428,8 @@
       "title": "Los Angeles Lakers at Oklahoma City Thunder",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "In Progress",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -441,8 +441,8 @@
       "title": "Houston Texans at Pittsburgh Steelers",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -454,8 +454,8 @@
       "title": "Sacramento Kings at Denver Nuggets",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -1084,6 +1084,19 @@
       "broadcastVerified": true
     },
     {
+      "id": "espn:soccer/usa.1:401938766",
+      "date": "2026-12-12",
+      "time": "23:30",
+      "sport": "MLS",
+      "competition": "MLS",
+      "title": "Charlotte FC at New England Revolution",
+      "service": "Apple TV",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
       "id": "espn:basketball/nba:401910091",
       "date": "2026-12-13",
       "time": "00:00",
@@ -1143,6 +1156,19 @@
       "competition": "NBA",
       "title": "Minnesota Timberwolves at Phoenix Suns",
       "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:soccer/usa.1:401938810",
+      "date": "2026-12-13",
+      "time": "02:00",
+      "sport": "MLS",
+      "competition": "MLS",
+      "title": "St. Louis CITY SC at Vancouver Whitecaps",
+      "service": "Apple TV",
       "source": "Scheduled data feed",
       "liveStatus": "Scheduled",
       "completed": false,
@@ -2066,6 +2092,19 @@
       "competition": "NBA",
       "title": "Atlanta Hawks at Denver Nuggets",
       "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:soccer/usa.1:401938809",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "sport": "MLS",
+      "competition": "MLS",
+      "title": "TBD Away at TBD Home",
+      "service": "Apple TV",
       "source": "Scheduled data feed",
       "liveStatus": "Scheduled",
       "completed": false,
