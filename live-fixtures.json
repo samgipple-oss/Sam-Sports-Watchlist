@@ -1,138 +1,8 @@
 {
-  "updatedAt": "2026-12-07T22:50:51.521261+00:00",
+  "updatedAt": "2026-12-08T10:55:09.071747+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
-    {
-      "id": "espn:soccer/eng.1:401879213",
-      "date": "2026-12-05",
-      "time": "12:30",
-      "sport": "Football",
-      "competition": "Premier League",
-      "title": "Liverpool at Chelsea",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Full Time",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:soccer/eng.1:401879215",
-      "date": "2026-12-05",
-      "time": "15:00",
-      "sport": "Football",
-      "competition": "Premier League",
-      "title": "Crystal Palace at Aston Villa",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Full Time",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:soccer/eng.1:401879216",
-      "date": "2026-12-05",
-      "time": "15:00",
-      "sport": "Football",
-      "competition": "Premier League",
-      "title": "Hull City at AFC Bournemouth",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Full Time",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:soccer/eng.1:401879211",
-      "date": "2026-12-05",
-      "time": "15:00",
-      "sport": "Football",
-      "competition": "Premier League",
-      "title": "Ipswich Town at Leeds United",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Full Time",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:soccer/eng.1:401879210",
-      "date": "2026-12-05",
-      "time": "16:35",
-      "sport": "Football",
-      "competition": "Premier League",
-      "title": "Coventry City at Manchester United",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Full Time",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:soccer/eng.1:401878747",
-      "date": "2026-12-05",
-      "time": "17:30",
-      "sport": "Football",
-      "competition": "Premier League",
-      "title": "Brighton & Hove Albion at Nottingham Forest",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Full Time",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:soccer/eng.1:401879214",
-      "date": "2026-12-05",
-      "time": "20:00",
-      "sport": "Football",
-      "competition": "Premier League",
-      "title": "Manchester City at Brentford",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Full Time",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:basketball/nba:401909452",
-      "date": "2026-12-06",
-      "time": "00:30",
-      "sport": "NBA",
-      "competition": "NBA",
-      "title": "Boston Celtics at Detroit Pistons",
-      "service": "League Pass",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": true
-    },
-    {
-      "id": "espn:soccer/usa.1:401937601",
-      "date": "2026-12-06",
-      "time": "00:30",
-      "sport": "MLS",
-      "competition": "MLS",
-      "title": "Columbus Crew at New England Revolution",
-      "service": "Apple TV",
-      "source": "Scheduled data feed",
-      "liveStatus": "Full Time",
-      "completed": true,
-      "broadcastVerified": true
-    },
-    {
-      "id": "espn:basketball/nba:401909453",
-      "date": "2026-12-06",
-      "time": "03:00",
-      "sport": "NBA",
-      "competition": "NBA",
-      "title": "Memphis Grizzlies at Portland Trail Blazers",
-      "service": "League Pass",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": true
-    },
     {
       "id": "espn:soccer/eng.1:401879212",
       "date": "2026-12-06",
@@ -467,8 +337,8 @@
       "title": "Miami Heat at Indiana Pacers",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -480,8 +350,8 @@
       "title": "Charlotte Hornets at Toronto Raptors",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -493,8 +363,8 @@
       "title": "Brooklyn Nets at Chicago Bulls",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -506,8 +376,8 @@
       "title": "Golden State Warriors at New Orleans Pelicans",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -519,8 +389,8 @@
       "title": "Dallas Cowboys at Seattle Seahawks",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -6139,16 +6009,37 @@
       "liveStatus": "Scheduled",
       "completed": false,
       "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401910311",
+      "date": "2027-01-11",
+      "time": "00:00",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "Chicago Bulls at Phoenix Suns",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401910312",
+      "date": "2027-01-11",
+      "time": "02:00",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "Charlotte Hornets at Sacramento Kings",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
     }
   ],
   "coverage": [
     {
       "feed": "baseball/mlb",
-      "date": "2026-12-05",
-      "ok": true
-    },
-    {
-      "feed": "baseball/mlb",
       "date": "2026-12-06",
       "ok": true
     },
@@ -6328,8 +6219,8 @@
       "ok": true
     },
     {
-      "feed": "basketball/nba",
-      "date": "2026-12-05",
+      "feed": "baseball/mlb",
+      "date": "2027-01-11",
       "ok": true
     },
     {
@@ -6513,8 +6404,8 @@
       "ok": true
     },
     {
-      "feed": "football/nfl",
-      "date": "2026-12-05",
+      "feed": "basketball/nba",
+      "date": "2027-01-11",
       "ok": true
     },
     {
@@ -6698,8 +6589,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/eng.1",
-      "date": "2026-12-05",
+      "feed": "football/nfl",
+      "date": "2027-01-11",
       "ok": true
     },
     {
@@ -6883,8 +6774,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/eng.w.1",
-      "date": "2026-12-05",
+      "feed": "soccer/eng.1",
+      "date": "2027-01-11",
       "ok": true
     },
     {
@@ -7068,8 +6959,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/uefa.champions",
-      "date": "2026-12-05",
+      "feed": "soccer/eng.w.1",
+      "date": "2027-01-11",
       "ok": true
     },
     {
@@ -7253,8 +7144,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/uefa.nations",
-      "date": "2026-12-05",
+      "feed": "soccer/uefa.champions",
+      "date": "2027-01-11",
       "ok": true
     },
     {
@@ -7438,8 +7329,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/uefa.wchampions",
-      "date": "2026-12-05",
+      "feed": "soccer/uefa.nations",
+      "date": "2027-01-11",
       "ok": true
     },
     {
@@ -7623,8 +7514,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/usa.1",
-      "date": "2026-12-05",
+      "feed": "soccer/uefa.wchampions",
+      "date": "2027-01-11",
       "ok": true
     },
     {
@@ -7805,6 +7696,11 @@
     {
       "feed": "soccer/usa.1",
       "date": "2027-01-10",
+      "ok": true
+    },
+    {
+      "feed": "soccer/usa.1",
+      "date": "2027-01-11",
       "ok": true
     }
   ],
