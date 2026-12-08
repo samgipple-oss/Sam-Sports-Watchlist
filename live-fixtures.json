@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:55:09.071747+00:00",
+  "updatedAt": "2026-12-08T23:32:01.582703+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -402,8 +402,8 @@
       "title": "Feyenoord Rotterdam at Viking FK",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -415,8 +415,8 @@
       "title": "Sabah FK at Villarreal",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -428,8 +428,8 @@
       "title": "Club Brugge at Napoli",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -441,8 +441,8 @@
       "title": "Galatasaray at AEK Athens",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -454,8 +454,8 @@
       "title": "Manchester City at Barcelona",
       "service": "Prime Video",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": true,
       "broadcastSource": "https://www.live-footballontv.com/live-champions-league-football-on-tv.html"
     },
@@ -468,8 +468,8 @@
       "title": "Paris Saint-Germain at Aston Villa",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -481,8 +481,8 @@
       "title": "RB Leipzig at Manchester United",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -494,8 +494,8 @@
       "title": "Slavia Prague at Bayern Munich",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -507,8 +507,8 @@
       "title": "Sporting CP at AS Roma",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
