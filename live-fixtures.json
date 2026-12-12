@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T02:30:37.616757+00:00",
+  "updatedAt": "2026-12-12T18:08:49.747845+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -220,8 +220,8 @@
       "title": "San Antonio Spurs at Boston Celtics",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Halftime",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -233,8 +233,8 @@
       "title": "London City Lionesses at Chelsea",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -246,8 +246,8 @@
       "title": "Brentford at Fulham",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -259,8 +259,8 @@
       "title": "Leeds United at Liverpool",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -272,8 +272,8 @@
       "title": "Newcastle United at Ipswich Town",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -285,7 +285,7 @@
       "title": "Chelsea at Manchester City",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "First Half",
       "completed": false,
       "broadcastVerified": false
     },
