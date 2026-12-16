@@ -1,372 +1,8 @@
 {
-  "updatedAt": "2026-12-15T15:25:06.924373+00:00",
+  "updatedAt": "2026-12-16T08:32:15.636379+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
-    {
-      "id": "espn:soccer/eng.w.1:401902850",
-      "date": "2026-12-13",
-      "time": "12:00",
-      "sport": "Football",
-      "competition": "WSL",
-      "title": "Brighton & Hove Albion at Manchester United",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Full Time",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:soccer/eng.w.1:401902847",
-      "date": "2026-12-13",
-      "time": "12:00",
-      "sport": "Football",
-      "competition": "WSL",
-      "title": "Manchester City at Crystal Palace",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Full Time",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:soccer/eng.1:401878746",
-      "date": "2026-12-13",
-      "time": "14:00",
-      "sport": "Football",
-      "competition": "Premier League",
-      "title": "AFC Bournemouth at Arsenal",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Full Time",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:soccer/eng.w.1:401902845",
-      "date": "2026-12-13",
-      "time": "14:00",
-      "sport": "Football",
-      "competition": "WSL",
-      "title": "Aston Villa at West Ham United",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Full Time",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:soccer/eng.1:401878745",
-      "date": "2026-12-13",
-      "time": "14:00",
-      "sport": "Football",
-      "competition": "Premier League",
-      "title": "Everton at Brighton & Hove Albion",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Full Time",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:soccer/eng.w.1:401902849",
-      "date": "2026-12-13",
-      "time": "14:00",
-      "sport": "Football",
-      "competition": "WSL",
-      "title": "Liverpool at Birmingham City",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Full Time",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:soccer/eng.1:401878741",
-      "date": "2026-12-13",
-      "time": "14:00",
-      "sport": "Football",
-      "competition": "Premier League",
-      "title": "Nottingham Forest at Sunderland",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Full Time",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:soccer/eng.1:401879208",
-      "date": "2026-12-13",
-      "time": "16:30",
-      "sport": "Football",
-      "competition": "Premier League",
-      "title": "Aston Villa at Coventry City",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Full Time",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:football/nfl:401873110",
-      "date": "2026-12-13",
-      "time": "18:00",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "Atlanta Falcons at Cleveland Browns",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:football/nfl:401873111",
-      "date": "2026-12-13",
-      "time": "18:00",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "Chicago Bears at Miami Dolphins",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:football/nfl:401873112",
-      "date": "2026-12-13",
-      "time": "18:00",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "Denver Broncos at New York Jets",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:football/nfl:401873113",
-      "date": "2026-12-13",
-      "time": "18:00",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "Houston Texans at Washington Commanders",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:football/nfl:401873114",
-      "date": "2026-12-13",
-      "time": "18:00",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "Indianapolis Colts at Philadelphia Eagles",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:football/nfl:401873119",
-      "date": "2026-12-13",
-      "time": "18:00",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "Kansas City Chiefs at Cincinnati Bengals",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:football/nfl:401873115",
-      "date": "2026-12-13",
-      "time": "18:00",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "New Orleans Saints at Carolina Panthers",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:football/nfl:401873116",
-      "date": "2026-12-13",
-      "time": "18:00",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "Tampa Bay Buccaneers at Baltimore Ravens",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:football/nfl:401873117",
-      "date": "2026-12-13",
-      "time": "18:00",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "Tennessee Titans at Detroit Lions",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:soccer/eng.1:401879207",
-      "date": "2026-12-13",
-      "time": "19:00",
-      "sport": "Football",
-      "competition": "Premier League",
-      "title": "Manchester United at Crystal Palace",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Full Time",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:basketball/nba:401910098",
-      "date": "2026-12-13",
-      "time": "20:00",
-      "sport": "NBA",
-      "competition": "NBA",
-      "title": "Boston Celtics at Brooklyn Nets",
-      "service": "League Pass",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": true
-    },
-    {
-      "id": "espn:basketball/nba:401910099",
-      "date": "2026-12-13",
-      "time": "20:30",
-      "sport": "NBA",
-      "competition": "NBA",
-      "title": "Toronto Raptors at Oklahoma City Thunder",
-      "service": "League Pass",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": true
-    },
-    {
-      "id": "espn:football/nfl:401873118",
-      "date": "2026-12-13",
-      "time": "21:05",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "Los Angeles Chargers at Las Vegas Raiders",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:football/nfl:401873120",
-      "date": "2026-12-13",
-      "time": "21:25",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "Los Angeles Rams at San Francisco 49ers",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:football/nfl:401873121",
-      "date": "2026-12-13",
-      "time": "21:25",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "New York Giants at Seattle Seahawks",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:basketball/nba:401910100",
-      "date": "2026-12-13",
-      "time": "22:00",
-      "sport": "NBA",
-      "competition": "NBA",
-      "title": "Detroit Pistons at Indiana Pacers",
-      "service": "League Pass",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": true
-    },
-    {
-      "id": "espn:basketball/nba:401910101",
-      "date": "2026-12-13",
-      "time": "23:00",
-      "sport": "NBA",
-      "competition": "NBA",
-      "title": "Houston Rockets at Chicago Bulls",
-      "service": "League Pass",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": true
-    },
-    {
-      "id": "espn:basketball/nba:401910102",
-      "date": "2026-12-14",
-      "time": "00:00",
-      "sport": "NBA",
-      "competition": "NBA",
-      "title": "LA Clippers at San Antonio Spurs",
-      "service": "League Pass",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": true
-    },
-    {
-      "id": "espn:football/nfl:401873122",
-      "date": "2026-12-14",
-      "time": "01:20",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "Buffalo Bills at Green Bay Packers",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:basketball/nba:401910103",
-      "date": "2026-12-14",
-      "time": "02:00",
-      "sport": "NBA",
-      "competition": "NBA",
-      "title": "New Orleans Pelicans at Sacramento Kings",
-      "service": "League Pass",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": true
-    },
     {
       "id": "espn:soccer/eng.1:401879205",
       "date": "2026-12-14",
@@ -545,8 +181,8 @@
       "title": "San Antonio Spurs at Cleveland Cavaliers",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -558,8 +194,8 @@
       "title": "Denver Nuggets at Portland Trail Blazers",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -4489,6 +4125,19 @@
       "broadcastVerified": true
     },
     {
+      "id": "espn:soccer/eng.w.1:401902833",
+      "date": "2027-01-09",
+      "time": "12:45",
+      "sport": "Football",
+      "competition": "WSL",
+      "title": "West Ham United at London City Lionesses",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
       "id": "espn:basketball/nba:401910299",
       "date": "2027-01-09",
       "time": "22:00",
@@ -4775,12 +4424,38 @@
       "broadcastVerified": false
     },
     {
-      "id": "espn:soccer/eng.w.1:401902837",
+      "id": "espn:soccer/eng.w.1:401902836",
       "date": "2027-01-10",
-      "time": "12:30",
+      "time": "12:00",
       "sport": "Football",
       "competition": "WSL",
-      "title": "Brighton & Hove Albion at Arsenal",
+      "title": "Everton at Aston Villa",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
+      "id": "espn:soccer/eng.w.1:401902834",
+      "date": "2027-01-10",
+      "time": "12:00",
+      "sport": "Football",
+      "competition": "WSL",
+      "title": "Manchester United at Crystal Palace",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
+      "id": "espn:soccer/eng.w.1:401902831",
+      "date": "2027-01-10",
+      "time": "12:45",
+      "sport": "Football",
+      "competition": "WSL",
+      "title": "Liverpool at Tottenham Hotspur",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
       "liveStatus": "Scheduled",
@@ -4801,64 +4476,25 @@
       "broadcastVerified": false
     },
     {
-      "id": "espn:soccer/eng.w.1:401902832",
+      "id": "espn:soccer/eng.w.1:401902837",
       "date": "2027-01-10",
       "time": "14:00",
+      "sport": "Football",
+      "competition": "WSL",
+      "title": "Brighton & Hove Albion at Arsenal",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
+      "id": "espn:soccer/eng.w.1:401902832",
+      "date": "2027-01-10",
+      "time": "15:00",
       "sport": "Football",
       "competition": "WSL",
       "title": "Chelsea at Manchester City",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:soccer/eng.w.1:401902836",
-      "date": "2027-01-10",
-      "time": "14:00",
-      "sport": "Football",
-      "competition": "WSL",
-      "title": "Everton at Aston Villa",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:soccer/eng.w.1:401902831",
-      "date": "2027-01-10",
-      "time": "14:00",
-      "sport": "Football",
-      "competition": "WSL",
-      "title": "Liverpool at Tottenham Hotspur",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:soccer/eng.w.1:401902834",
-      "date": "2027-01-10",
-      "time": "14:00",
-      "sport": "Football",
-      "competition": "WSL",
-      "title": "Manchester United at Crystal Palace",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:soccer/eng.w.1:401902833",
-      "date": "2027-01-10",
-      "time": "14:00",
-      "sport": "Football",
-      "competition": "WSL",
-      "title": "West Ham United at London City Lionesses",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
       "liveStatus": "Scheduled",
@@ -5904,16 +5540,168 @@
       "liveStatus": "Scheduled",
       "completed": false,
       "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401909476",
+      "date": "2027-01-19",
+      "time": "00:30",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "Houston Rockets at Memphis Grizzlies",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401910366",
+      "date": "2027-01-19",
+      "time": "01:00",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "Oklahoma City Thunder at Dallas Mavericks",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401910367",
+      "date": "2027-01-19",
+      "time": "03:30",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "Phoenix Suns at LA Clippers",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:soccer/uefa.champions:401915364",
+      "date": "2027-01-19",
+      "time": "17:45",
+      "sport": "Football",
+      "competition": "Champions League",
+      "title": "Atlético Madrid at Bodo/Glimt",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
+      "id": "espn:soccer/uefa.champions:401915363",
+      "date": "2027-01-19",
+      "time": "17:45",
+      "sport": "Football",
+      "competition": "Champions League",
+      "title": "Feyenoord Rotterdam at Galatasaray",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
+      "id": "espn:soccer/uefa.champions:401915362",
+      "date": "2027-01-19",
+      "time": "20:00",
+      "sport": "Football",
+      "competition": "Champions League",
+      "title": "AS Roma at AEK Athens",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
+      "id": "espn:soccer/uefa.champions:401915279",
+      "date": "2027-01-19",
+      "time": "20:00",
+      "sport": "Football",
+      "competition": "Champions League",
+      "title": "Borussia Dortmund at Aston Villa",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
+      "id": "espn:soccer/uefa.champions:401915359",
+      "date": "2027-01-19",
+      "time": "20:00",
+      "sport": "Football",
+      "competition": "Champions League",
+      "title": "Club Brugge at VfB Stuttgart",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
+      "id": "espn:soccer/uefa.champions:401915280",
+      "date": "2027-01-19",
+      "time": "20:00",
+      "sport": "Football",
+      "competition": "Champions League",
+      "title": "LASK Linz at Real Madrid",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
+      "id": "espn:soccer/uefa.champions:401915360",
+      "date": "2027-01-19",
+      "time": "20:00",
+      "sport": "Football",
+      "competition": "Champions League",
+      "title": "Liverpool at Internazionale",
+      "service": "Prime Video",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true,
+      "broadcastSource": "https://www.live-footballontv.com/live-champions-league-football-on-tv.html"
+    },
+    {
+      "id": "espn:soccer/uefa.champions:401915278",
+      "date": "2027-01-19",
+      "time": "20:00",
+      "sport": "Football",
+      "competition": "Champions League",
+      "title": "Slavia Prague at FC Porto",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
+      "id": "espn:soccer/uefa.champions:401915361",
+      "date": "2027-01-19",
+      "time": "20:00",
+      "sport": "Football",
+      "competition": "Champions League",
+      "title": "Slovan Bratislava at Lille",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
     }
   ],
   "coverage": [
     {
       "feed": "baseball/mlb",
-      "date": "2026-12-13",
-      "ok": true
-    },
-    {
-      "feed": "baseball/mlb",
       "date": "2026-12-14",
       "ok": true
     },
@@ -6093,8 +5881,8 @@
       "ok": true
     },
     {
-      "feed": "basketball/nba",
-      "date": "2026-12-13",
+      "feed": "baseball/mlb",
+      "date": "2027-01-19",
       "ok": true
     },
     {
@@ -6278,8 +6066,8 @@
       "ok": true
     },
     {
-      "feed": "football/nfl",
-      "date": "2026-12-13",
+      "feed": "basketball/nba",
+      "date": "2027-01-19",
       "ok": true
     },
     {
@@ -6463,8 +6251,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/eng.1",
-      "date": "2026-12-13",
+      "feed": "football/nfl",
+      "date": "2027-01-19",
       "ok": true
     },
     {
@@ -6648,8 +6436,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/eng.w.1",
-      "date": "2026-12-13",
+      "feed": "soccer/eng.1",
+      "date": "2027-01-19",
       "ok": true
     },
     {
@@ -6833,8 +6621,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/uefa.champions",
-      "date": "2026-12-13",
+      "feed": "soccer/eng.w.1",
+      "date": "2027-01-19",
       "ok": true
     },
     {
@@ -7018,8 +6806,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/uefa.nations",
-      "date": "2026-12-13",
+      "feed": "soccer/uefa.champions",
+      "date": "2027-01-19",
       "ok": true
     },
     {
@@ -7203,8 +6991,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/uefa.wchampions",
-      "date": "2026-12-13",
+      "feed": "soccer/uefa.nations",
+      "date": "2027-01-19",
       "ok": true
     },
     {
@@ -7388,8 +7176,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/usa.1",
-      "date": "2026-12-13",
+      "feed": "soccer/uefa.wchampions",
+      "date": "2027-01-19",
       "ok": true
     },
     {
@@ -7570,6 +7358,11 @@
     {
       "feed": "soccer/usa.1",
       "date": "2027-01-18",
+      "ok": true
+    },
+    {
+      "feed": "soccer/usa.1",
+      "date": "2027-01-19",
       "ok": true
     }
   ],
