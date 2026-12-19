@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:59:12.347495+00:00",
+  "updatedAt": "2026-12-19T19:06:37.410078+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -272,8 +272,8 @@
       "title": "Coventry City at AFC Bournemouth",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -285,8 +285,8 @@
       "title": "Fulham at Leeds United",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -298,8 +298,8 @@
       "title": "Hull City at Manchester City",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -311,7 +311,7 @@
       "title": "Tottenham Hotspur at Liverpool",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "Second Half",
       "completed": false,
       "broadcastVerified": false
     },
