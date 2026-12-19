@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:11:15.200360+00:00",
+  "updatedAt": "2026-12-19T14:59:12.347495+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -233,8 +233,8 @@
       "title": "Newcastle United at Brentford",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -246,8 +246,8 @@
       "title": "Chelsea at Brighton & Hove Albion",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -259,8 +259,8 @@
       "title": "London City Lionesses at Aston Villa",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
