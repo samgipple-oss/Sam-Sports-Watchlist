@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:06:37.410078+00:00",
+  "updatedAt": "2026-12-19T23:52:21.565753+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -311,8 +311,8 @@
       "title": "Tottenham Hotspur at Liverpool",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Second Half",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -324,7 +324,7 @@
       "title": "Seattle Seahawks at Philadelphia Eagles",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "In Progress",
       "completed": false,
       "broadcastVerified": false
     },
@@ -337,7 +337,7 @@
       "title": "Portland Trail Blazers at Charlotte Hornets",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "In Progress",
       "completed": false,
       "broadcastVerified": true
     },
