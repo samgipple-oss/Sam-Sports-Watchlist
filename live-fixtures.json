@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:57:28.419724+00:00",
+  "updatedAt": "2026-12-20T12:12:31.475265+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -350,7 +350,7 @@
       "title": "Arsenal at Charlton Athletic",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "First Half",
       "completed": false,
       "broadcastVerified": false
     },
@@ -363,7 +363,7 @@
       "title": "Everton at Manchester City",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "First Half",
       "completed": false,
       "broadcastVerified": false
     },
