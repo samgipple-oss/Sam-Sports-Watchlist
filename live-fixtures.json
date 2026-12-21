@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:37:45.146443+00:00",
+  "updatedAt": "2026-12-21T15:15:57.838793+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -571,8 +571,8 @@
       "title": "Indiana Pacers at LA Clippers",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "In Progress",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
