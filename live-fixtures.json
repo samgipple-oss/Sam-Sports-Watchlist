@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:42:24.573440+00:00",
+  "updatedAt": "2026-12-22T16:44:07.360936+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -2162,6 +2162,19 @@
       "broadcastVerified": true
     },
     {
+      "id": "espn:football/nfl:401873160",
+      "date": "2027-01-02",
+      "time": "21:30",
+      "sport": "NFL",
+      "competition": "NFL",
+      "title": "Washington Commanders at Jacksonville Jaguars",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
       "id": "espn:basketball/nba:401910242",
       "date": "2027-01-02",
       "time": "22:00",
@@ -2212,6 +2225,19 @@
       "liveStatus": "Scheduled",
       "completed": false,
       "broadcastVerified": true
+    },
+    {
+      "id": "espn:football/nfl:401873158",
+      "date": "2027-01-03",
+      "time": "01:00",
+      "sport": "NFL",
+      "competition": "NFL",
+      "title": "Kansas City Chiefs at Los Angeles Chargers",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
     },
     {
       "id": "espn:basketball/nba:401910246",
@@ -2279,58 +2305,6 @@
       "broadcastVerified": true
     },
     {
-      "id": "espn:football/nfl:401873157",
-      "date": "2027-01-03",
-      "time": "05:00",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "Denver Broncos at New England Patriots",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:football/nfl:401873158",
-      "date": "2027-01-03",
-      "time": "05:00",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "Kansas City Chiefs at Los Angeles Chargers",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:football/nfl:401873159",
-      "date": "2027-01-03",
-      "time": "05:00",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "Los Angeles Rams at Tampa Bay Buccaneers",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:football/nfl:401873160",
-      "date": "2027-01-03",
-      "time": "05:00",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "Washington Commanders at Jacksonville Jaguars",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
-      "broadcastVerified": false
-    },
-    {
       "id": "espn:soccer/eng.1:401879183",
       "date": "2027-01-03",
       "time": "14:00",
@@ -2376,6 +2350,19 @@
       "sport": "NFL",
       "competition": "NFL",
       "title": "Indianapolis Colts at Cleveland Browns",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
+      "id": "espn:football/nfl:401873159",
+      "date": "2027-01-03",
+      "time": "18:00",
+      "sport": "NFL",
+      "competition": "NFL",
+      "title": "Los Angeles Rams at Tampa Bay Buccaneers",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
       "liveStatus": "Scheduled",
@@ -2467,6 +2454,19 @@
       "sport": "NFL",
       "competition": "NFL",
       "title": "Detroit Lions at Chicago Bears",
+      "service": "Check broadcaster",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": false
+    },
+    {
+      "id": "espn:football/nfl:401873170",
+      "date": "2027-01-03",
+      "time": "21:25",
+      "sport": "NFL",
+      "competition": "NFL",
+      "title": "Philadelphia Eagles at San Francisco 49ers",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
       "liveStatus": "Scheduled",
@@ -2578,12 +2578,12 @@
       "broadcastVerified": true
     },
     {
-      "id": "espn:football/nfl:401873170",
+      "id": "espn:football/nfl:401873157",
       "date": "2027-01-04",
       "time": "01:20",
       "sport": "NFL",
       "competition": "NFL",
-      "title": "Philadelphia Eagles at San Francisco 49ers",
+      "title": "Denver Broncos at New England Patriots",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
       "liveStatus": "Scheduled",
