@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:29:16.208449+00:00",
+  "updatedAt": "2026-12-25T18:42:43.108615+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -220,7 +220,7 @@
       "title": "San Antonio Spurs at New York Knicks",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "In Progress",
       "completed": false,
       "broadcastVerified": true
     },
@@ -233,7 +233,7 @@
       "title": "Green Bay Packers at Chicago Bears",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "In Progress",
       "completed": false,
       "broadcastVerified": false
     },
