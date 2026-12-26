@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:39:50.183244+00:00",
+  "updatedAt": "2026-12-26T21:47:59.129669+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -194,8 +194,8 @@
       "title": "Liverpool at Hull City",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "First Half",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -207,8 +207,8 @@
       "title": "Portland Trail Blazers at Washington Wizards",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -220,7 +220,7 @@
       "title": "Manchester City at Newcastle United",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "Second Half",
       "completed": false,
       "broadcastVerified": false
     },
@@ -233,7 +233,7 @@
       "title": "Charlotte Hornets at Atlanta Hawks",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "In Progress",
       "completed": false,
       "broadcastVerified": true
     },
@@ -246,7 +246,7 @@
       "title": "Cincinnati Bengals at Indianapolis Colts",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "In Progress",
       "completed": false,
       "broadcastVerified": false
     },
