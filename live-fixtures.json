@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:10:19.305240+00:00",
+  "updatedAt": "2026-12-26T09:55:40.986980+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -90,8 +90,8 @@
       "title": "Oklahoma City Thunder at Minnesota Timberwolves",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -103,8 +103,8 @@
       "title": "Los Angeles Rams at Seattle Seahawks",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -116,8 +116,8 @@
       "title": "Denver Nuggets at Golden State Warriors",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
