@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:13:55.136623+00:00",
+  "updatedAt": "2026-12-27T19:45:07.308386+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -337,8 +337,8 @@
       "title": "Chelsea at Coventry City",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -350,8 +350,8 @@
       "title": "Nottingham Forest at Manchester United",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -363,7 +363,7 @@
       "title": "Arizona Cardinals at New Orleans Saints",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "Halftime",
       "completed": false,
       "broadcastVerified": false
     },
@@ -376,7 +376,7 @@
       "title": "Carolina Panthers at Pittsburgh Steelers",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "In Progress",
       "completed": false,
       "broadcastVerified": false
     },
@@ -389,7 +389,7 @@
       "title": "Cleveland Browns at Baltimore Ravens",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "In Progress",
       "completed": false,
       "broadcastVerified": false
     },
@@ -402,7 +402,7 @@
       "title": "Los Angeles Chargers at Miami Dolphins",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "In Progress",
       "completed": false,
       "broadcastVerified": false
     },
@@ -415,7 +415,7 @@
       "title": "New England Patriots at New York Jets",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "In Progress",
       "completed": false,
       "broadcastVerified": false
     },
@@ -428,7 +428,7 @@
       "title": "Tampa Bay Buccaneers at Atlanta Falcons",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "In Progress",
       "completed": false,
       "broadcastVerified": false
     },
@@ -441,7 +441,7 @@
       "title": "Arsenal at Crystal Palace",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "First Half",
       "completed": false,
       "broadcastVerified": false
     },
