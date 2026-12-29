@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:15:24.144898+00:00",
+  "updatedAt": "2026-12-29T23:35:59.073245+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -389,8 +389,8 @@
       "title": "Brighton & Hove Albion at Tottenham Hotspur",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -402,8 +402,8 @@
       "title": "Leeds United at Hull City",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
@@ -415,8 +415,8 @@
       "title": "Manchester City at Everton",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Full Time",
+      "completed": true,
       "broadcastVerified": false
     },
     {
