@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:10:28.991817+00:00",
+  "updatedAt": "2026-12-31T23:35:39.254716+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -337,8 +337,8 @@
       "title": "San Antonio Spurs at Charlotte Hornets",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -350,8 +350,8 @@
       "title": "LA Clippers at Cleveland Cavaliers",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -363,8 +363,8 @@
       "title": "Milwaukee Bucks at Atlanta Hawks",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -376,8 +376,8 @@
       "title": "Orlando Magic at Indiana Pacers",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -389,7 +389,7 @@
       "title": "Denver Nuggets at Minnesota Timberwolves",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "End of Period",
       "completed": false,
       "broadcastVerified": true
     },
@@ -402,7 +402,7 @@
       "title": "Brooklyn Nets at Sacramento Kings",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "In Progress",
       "completed": false,
       "broadcastVerified": true
     },
