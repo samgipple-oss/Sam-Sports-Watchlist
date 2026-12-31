@@ -1,73 +1,8 @@
 {
-  "updatedAt": "2026-12-30T23:37:26.638524+00:00",
+  "updatedAt": "2026-12-31T06:18:14.304735+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
-    {
-      "id": "espn:basketball/nba:401910207",
-      "date": "2026-12-29",
-      "time": "00:30",
-      "sport": "NBA",
-      "competition": "NBA",
-      "title": "New Orleans Pelicans at Toronto Raptors",
-      "service": "League Pass",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": true
-    },
-    {
-      "id": "espn:basketball/nba:401910208",
-      "date": "2026-12-29",
-      "time": "01:00",
-      "sport": "NBA",
-      "competition": "NBA",
-      "title": "Cleveland Cavaliers at Boston Celtics",
-      "service": "League Pass",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": true
-    },
-    {
-      "id": "espn:football/nfl:401873155",
-      "date": "2026-12-29",
-      "time": "01:15",
-      "sport": "NFL",
-      "competition": "NFL",
-      "title": "New York Giants at Detroit Lions",
-      "service": "Check broadcaster",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": false
-    },
-    {
-      "id": "espn:basketball/nba:401910209",
-      "date": "2026-12-29",
-      "time": "02:00",
-      "sport": "NBA",
-      "competition": "NBA",
-      "title": "Golden State Warriors at Phoenix Suns",
-      "service": "League Pass",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": true
-    },
-    {
-      "id": "espn:basketball/nba:401910210",
-      "date": "2026-12-29",
-      "time": "03:30",
-      "sport": "NBA",
-      "competition": "NBA",
-      "title": "Minnesota Timberwolves at Denver Nuggets",
-      "service": "League Pass",
-      "source": "Scheduled data feed",
-      "liveStatus": "Final",
-      "completed": true,
-      "broadcastVerified": true
-    },
     {
       "id": "espn:soccer/eng.1:401879186",
       "date": "2026-12-29",
@@ -324,8 +259,8 @@
       "title": "New Orleans Pelicans at Detroit Pistons",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -337,8 +272,8 @@
       "title": "Washington Wizards at Toronto Raptors",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -350,8 +285,8 @@
       "title": "Boston Celtics at Chicago Bulls",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -363,8 +298,8 @@
       "title": "New York Knicks at Utah Jazz",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -376,8 +311,8 @@
       "title": "Philadelphia 76ers at Phoenix Suns",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -389,8 +324,8 @@
       "title": "Houston Rockets at Golden State Warriors",
       "service": "League Pass",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
-      "completed": false,
+      "liveStatus": "Final",
+      "completed": true,
       "broadcastVerified": true
     },
     {
@@ -5723,16 +5658,141 @@
       "liveStatus": "Scheduled",
       "completed": false,
       "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401910474",
+      "date": "2027-02-03",
+      "time": "00:00",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "Chicago Bulls at Detroit Pistons",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401910475",
+      "date": "2027-02-03",
+      "time": "00:00",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "New Orleans Pelicans at Orlando Magic",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401910476",
+      "date": "2027-02-03",
+      "time": "00:30",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "Charlotte Hornets at Miami Heat",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401910477",
+      "date": "2027-02-03",
+      "time": "01:00",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "Los Angeles Lakers at Boston Celtics",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401910478",
+      "date": "2027-02-03",
+      "time": "01:00",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "Toronto Raptors at Dallas Mavericks",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401910479",
+      "date": "2027-02-03",
+      "time": "02:00",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "Oklahoma City Thunder at Denver Nuggets",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401910480",
+      "date": "2027-02-03",
+      "time": "03:30",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "San Antonio Spurs at LA Clippers",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:basketball/nba:401910481",
+      "date": "2027-02-03",
+      "time": "04:00",
+      "sport": "NBA",
+      "competition": "NBA",
+      "title": "Minnesota Timberwolves at Portland Trail Blazers",
+      "service": "League Pass",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:soccer/uefa.wchampions:401945488",
+      "date": "2027-02-03",
+      "time": "17:45",
+      "sport": "Football",
+      "competition": "Women’s Champions League",
+      "title": "Juventus at Paris FC",
+      "service": "Disney+",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
+    },
+    {
+      "id": "espn:soccer/uefa.wchampions:401945509",
+      "date": "2027-02-03",
+      "time": "20:00",
+      "sport": "Football",
+      "competition": "Women’s Champions League",
+      "title": "Manchester City at Benfica",
+      "service": "Disney+",
+      "source": "Scheduled data feed",
+      "liveStatus": "Scheduled",
+      "completed": false,
+      "broadcastVerified": true
     }
   ],
   "coverage": [
     {
       "feed": "baseball/mlb",
-      "date": "2026-12-28",
-      "ok": true
-    },
-    {
-      "feed": "baseball/mlb",
       "date": "2026-12-29",
       "ok": true
     },
@@ -5912,8 +5972,8 @@
       "ok": true
     },
     {
-      "feed": "basketball/nba",
-      "date": "2026-12-28",
+      "feed": "baseball/mlb",
+      "date": "2027-02-03",
       "ok": true
     },
     {
@@ -6097,8 +6157,8 @@
       "ok": true
     },
     {
-      "feed": "football/nfl",
-      "date": "2026-12-28",
+      "feed": "basketball/nba",
+      "date": "2027-02-03",
       "ok": true
     },
     {
@@ -6282,8 +6342,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/eng.1",
-      "date": "2026-12-28",
+      "feed": "football/nfl",
+      "date": "2027-02-03",
       "ok": true
     },
     {
@@ -6467,8 +6527,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/eng.w.1",
-      "date": "2026-12-28",
+      "feed": "soccer/eng.1",
+      "date": "2027-02-03",
       "ok": true
     },
     {
@@ -6652,8 +6712,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/uefa.champions",
-      "date": "2026-12-28",
+      "feed": "soccer/eng.w.1",
+      "date": "2027-02-03",
       "ok": true
     },
     {
@@ -6837,8 +6897,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/uefa.nations",
-      "date": "2026-12-28",
+      "feed": "soccer/uefa.champions",
+      "date": "2027-02-03",
       "ok": true
     },
     {
@@ -7022,8 +7082,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/uefa.wchampions",
-      "date": "2026-12-28",
+      "feed": "soccer/uefa.nations",
+      "date": "2027-02-03",
       "ok": true
     },
     {
@@ -7207,8 +7267,8 @@
       "ok": true
     },
     {
-      "feed": "soccer/usa.1",
-      "date": "2026-12-28",
+      "feed": "soccer/uefa.wchampions",
+      "date": "2027-02-03",
       "ok": true
     },
     {
@@ -7389,6 +7449,11 @@
     {
       "feed": "soccer/usa.1",
       "date": "2027-02-02",
+      "ok": true
+    },
+    {
+      "feed": "soccer/usa.1",
+      "date": "2027-02-03",
       "ok": true
     }
   ],
