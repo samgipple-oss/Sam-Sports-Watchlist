@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:08:16.546613+00:00",
+  "updatedAt": "2027-01-02T13:40:44.292935+00:00",
   "successfulChecks": 333,
   "totalChecks": 333,
   "items": [
@@ -233,7 +233,7 @@
       "title": "Manchester United at Brighton & Hove Albion",
       "service": "Check broadcaster",
       "source": "Scheduled data feed",
-      "liveStatus": "Scheduled",
+      "liveStatus": "Second Half",
       "completed": false,
       "broadcastVerified": false
     },
